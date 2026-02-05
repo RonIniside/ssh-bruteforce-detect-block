@@ -1,0 +1,9 @@
+# Ignore authentication logs
+auth.log
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore screenshots folder
+screenshots/
